@@ -8,11 +8,6 @@ Computer Engineer with a strong interest in the automotive sector, control syste
 
 Former Software Engineer at **E-Racing Bergamo**, a Formula SAE team, where I worked on data acquisition and telemetry systems for a race car.
 
-🎯 **Career Goals**
-
-Seeking a challenging role in the **automotive/motorsport sector**, where I can continuously learn, collaborate with talented teams, and contribute to technological innovation.
-
-
 <p align="center">
   <!-- PROGRAMMING LANGUAGES -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="25" alt="C++" title="C++" />
@@ -23,12 +18,6 @@ Seeking a challenging role in the **automotive/motorsport sector**, where I can 
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="25" alt="Python" title="Python" />
   <img width="12" />
-</p>
-
-
-## 📊 Stats
-<p align="center">
-  <img src="github-metrics.svg" width="500">
 </p>
 
 ## 🟩 Contributions
